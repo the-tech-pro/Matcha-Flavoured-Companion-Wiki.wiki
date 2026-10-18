@@ -45,7 +45,7 @@ For example, a plain Netherite stack can appear alongside Adamant gear with simi
 
 This never deletes inventory items, changes statistics, changes textures, removes recipes, or hides every vanilla item. Plain outputs known to be produced by Matcha remain listed. The effect in each browser depends on the corresponding catalogue integration being enabled.
 
-In 1.4.1, disabling this option also restores plain equipment listings during Creative material-set ordering; earlier ordering logic could still omit some of them.
+In 1.4.2, disabling this option also restores plain equipment listings during Creative material-set ordering; earlier ordering logic could still omit some of them.
 
 ## JEI configuration and included libraries
 

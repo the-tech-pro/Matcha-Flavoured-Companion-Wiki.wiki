@@ -2,13 +2,13 @@
 
 ## Title screen is not Matcha-themed
 
-Companion 1.4.1 loads the enabled menu layers before world detection. In earlier 1.4.0 builds, waiting for a world profile could leave the first menu Vanilla.
+Companion 1.4.2 loads the enabled menu layers before world detection. In earlier 1.4.0 builds, waiting for a world profile could leave the first menu Vanilla.
 
 Check that **All Matcha Visuals** is selected, or that **Buttons, Sliders & Scrollbars** is enabled, and press the root **Save Changes** button. Higher-priority resource packs or interface mods may override these assets. Selecting the Vanilla preset intentionally leaves optional menus Vanilla.
 
 ## Chat shows `log.kleispack...` instead of readable messages
 
-Those strings are translation keys sent by Matcha's gameplay data. The client needs the corresponding resource translations and sometimes custom font glyphs. From 1.4.1, the Companion keeps these available before the first world/server message and independently of optional terminology and GUI choices.
+Those strings are translation keys sent by Matcha's gameplay data. The client needs the corresponding resource translations and sometimes custom font glyphs. From 1.4.2, the Companion keeps these available before the first world/server message and independently of optional terminology and GUI choices.
 
 Use a supported Matcha version, confirm the Companion version, and check for conflicting full Matcha packs or language packs. Record the exact untranslated key and Matcha release when reporting a remaining issue. A similar-sounding key may be spelled differently, so copying the text is helpful.
 
@@ -39,6 +39,10 @@ Check Show Recipe Browser separately from Matcha Items in JEI. The former contro
 ## Advancements will not open or are small
 
 Check Minecraft's Advancements keybind; the default is L. Resolve conflicts in Controls → Key Binds. A mod that replaces the entire advancement screen can bypass the vanilla layout enlarged by the Companion. The artwork toggle changes styling, not the expansion behaviour.
+
+## Windows crashes during resource loading
+
+Companion 1.4.2 selects its configured packs before the first load and gives Windows resource-preparation workers dedicated 4 MiB stacks. This addresses the reproduced native reload failure without adding launcher arguments. Update older Companion installations to the current release. If a crash remains, include the exact Companion/Java versions and the relevant crash report or native error code with your report.
 
 ## Reporting an issue
 

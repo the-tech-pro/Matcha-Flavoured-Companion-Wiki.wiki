@@ -13,7 +13,7 @@ Selecting a preset stages its visual choices. Use the main **Save Changes** butt
 | All Matcha Visuals | Enables all available optional Matcha textures, GUI groups and ordinary terminology choices. This is the default visual setup. |
 | Vanilla Visuals + Matcha Custom Content | Disables optional replacements for ordinary Minecraft content while retaining the assets and names custom Matcha content requires. |
 
-Neither preset disables Matcha gameplay or converts custom items into ordinary vanilla items. Required content stays supported. From 1.4.1, required status-message translations and glyphs are available even before world detection and even when optional visuals are Vanilla.
+Neither preset disables Matcha gameplay or converts custom items into ordinary vanilla items. Required content stays supported. From 1.4.2, required status-message translations and glyphs are available even before world detection and even when optional visuals are Vanilla.
 
 ## Creating a personal preset
 

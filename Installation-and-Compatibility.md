@@ -39,7 +39,7 @@ Visual settings and personal presets belong to the client installation. Automati
 
 ## Before a world opens
 
-From 1.4.1, enabled interface visuals are available on the first title screen. A supported installed Matcha mod supplies the menu artwork version; otherwise the latest supported profile for the running Minecraft version supplies it. This is presentation only, and does not claim to have detected a world's Matcha gameplay.
+From 1.4.2, enabled interface visuals are available on the first title screen. A supported installed Matcha mod supplies the menu artwork version; otherwise the latest supported profile for the running Minecraft version supplies it. This is presentation only, and does not claim to have detected a world's Matcha gameplay.
 
 Required translations and font glyphs remain available independently of optional visual settings. Selecting Vanilla visuals does not intentionally expose translation keys in welcome or difficulty messages.
 
