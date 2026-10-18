@@ -2,7 +2,7 @@
 
 Matcha Flavoured Companion is a client-side Fabric mod for customising Matcha's visuals, finding its custom items in Creative and JEI, and navigating a larger advancements menu. Install Matcha's gameplay content separately. The Companion includes matching resource assets and JEI.
 
-This guide describes **Companion 1.4.1**. One Companion JAR supports **Matcha 1.03, 1.12, 1.12.5 and 1.12.7-beta**. Read the compatibility page before choosing Matcha; matching a Minecraft version alone does not establish support for every Matcha release.
+This guide describes **Companion 1.4.1**. The 1.4.1 fixes are currently available as a built update; the latest published Modrinth release may still be 1.4.0, so check the version on the download page. One Companion JAR supports **Matcha 1.03, 1.12, 1.12.5 and 1.12.7-beta**. Read the compatibility page before choosing Matcha; matching a Minecraft version alone does not establish support for every Matcha release.
 
 ## Start here
 
